@@ -2,6 +2,7 @@
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error
 from sklearn.model_selection import train_test_split
+import pandas as pd
 
 from data import cargar_datos, separar_variables
 
@@ -25,7 +26,6 @@ def entrenar():
     print(f"MAE: {mae:.1f} tazas")
 
     # Predicción de ejemplo: día frío y lluvioso en Bogotá
-    import pandas as pd
     ejemplo = pd.DataFrame({"temperatura_c": [10.0], "llovio": [1]})
     print(f"Predicción para 10 °C con lluvia: {modelo.predict(ejemplo)[0]:.0f} tazas")
 
