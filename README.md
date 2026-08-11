@@ -7,7 +7,7 @@ Predicción de ventas diarias de un café en Bogotá según la temperatura y la 
 ```bash
 python -m venv .venv
 source .venv/bin/activate        # En Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+cd
 python src/train.py
 ```
 
